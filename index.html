@@ -14,21 +14,33 @@ p{font-size:clamp(18px,1.51vw,25px);line-height:1.42;letter-spacing:-.015em;max-
 figure{margin:0;position:relative}.art{position:relative;aspect-ratio:1.22}.art i{position:absolute;color:#777e7a;font:19px monospace;pointer-events:none}.art i:nth-of-type(even){right:0}.art i:nth-of-type(-n+2){top:0}.art i:nth-of-type(n+3){bottom:0}
 canvas{position:absolute;width:110%;height:115%;left:-5%;top:-8%;cursor:grab;touch-action:pan-y}canvas:active{cursor:grabbing}
 figcaption{justify-content:center;gap:18px;position:relative;margin-top:9px}figcaption button{border:1px solid #bec5c1;border-radius:50%;width:39px;height:39px;font:21px Arial}figcaption button:hover{border-color:currentColor}output{font-size:13px;letter-spacing:.04em}
-#work,#year,footer{border-top:1px solid var(--line);padding:5vw 0}h2{gap:16px;font-size:23px;margin:0 0 3vw;letter-spacing:-.03em}b{color:var(--blue)}b:before{content:'['}b:after{content:']'}
-details{border-top:1px solid var(--line)}summary{cursor:pointer;list-style:none;padding:2vw 0;font-size:clamp(25px,3.4vw,60px);letter-spacing:-.05em;gap:3vw}summary::-webkit-details-marker{display:none}summary svg{width:1em;flex:none;stroke:var(--blue);stroke-width:1.7;fill:none}details:nth-of-type(2) svg{stroke:#00b660}summary:after{content:'+';margin-left:auto;font:lighter .8em L}details[open] summary:after{content:'−'}details p{margin:0 0 3vw 6.4vw}
-#year{display:grid;grid-template-columns:35% auto;align-items:start;padding-bottom:8vw}h3{margin:0 0 .4em;font-size:6vw;letter-spacing:-.065em;color:var(--blue)}footer{border-bottom:0;font-size:15px}
-@media(max-width:760px){header{height:72px}.brand img:first-child{width:29px}.brand img+img{width:60px}nav{display:none}.hero{display:flex;flex-direction:column;align-items:stretch;padding:44px 0;gap:36px}h1 img{width:78%;max-width:380px}h1 span{font-size:min(7.7vw,39px);margin-top:7px}.intro p{margin:18px 0 22px;font-size:17px}.cta{padding:14px 19px;font-size:15px}figure{max-width:500px;width:100%;margin:auto}#work,#year{padding:40px 0}h2{margin-bottom:26px;font-size:19px}summary{padding:23px 0;font-size:23px;gap:15px}details p{margin:0 0 24px;font-size:17px}#year{display:block}h3{font-size:12vw}footer{font-size:13px}}
+#work,footer{border-top:1px solid var(--line);padding:5vw 0}h2{gap:16px;font-size:23px;margin:0 0 3vw;letter-spacing:-.03em}b{color:var(--blue)}b:before{content:'['}b:after{content:']'}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;list-style:none;padding:2vw 0;font-size:clamp(25px,3.4vw,60px);letter-spacing:-.05em;gap:3vw}summary::-webkit-details-marker{display:none}summary svg{width:1em;flex:none;stroke:var(--blue);stroke-width:1.7;fill:none}details:nth-of-type(2) svg{stroke:#00b660}summary:after{content:'+';margin-left:auto;font:lighter .8em L}details[open] summary:after{content:'−'}
+footer{border-bottom:0;font-size:15px}
+.news{margin:0 0 3vw 6.4vw;--accent:var(--blue)}
+#crypto{--accent:#008c51}
+.news h3,.news time{font:14px 'Courier New',monospace;color:var(--accent)}
+.news h3{text-transform:uppercase;letter-spacing:.08em;margin:0 0 16px}
+.news h3:before{content:'';display:inline-block;width:7px;height:7px;background:currentColor;margin:0 10px 1px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.news p{font-size:17px;color:#495252}
+.empty{padding:0 0 8px}
+.news article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;overflow-wrap:anywhere}
+.news h4{margin:14px 0 10px;font-size:24px;letter-spacing:-.03em}
+.news a{display:inline-block;margin-top:20px;color:var(--accent)}
+.news a:hover{text-decoration:underline}
+@media(max-width:760px){header{height:72px}.brand img:first-child{width:29px}.brand img+img{width:60px}nav{display:none}.hero{display:flex;flex-direction:column;align-items:stretch;padding:44px 0;gap:36px}h1 img{width:78%;max-width:380px}h1 span{font-size:min(7.7vw,39px);margin-top:7px}.intro p{margin:18px 0 22px;font-size:17px}.cta{padding:14px 19px;font-size:15px}figure{max-width:500px;width:100%;margin:auto}#work{padding:40px 0}h2{margin-bottom:26px;font-size:19px}summary{padding:23px 0;font-size:23px;gap:15px}.news{margin:0 0 26px}footer{font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
 <body id="top">
 <header><a class="brand" href="#top"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHBhdGggZmlsbD0iIzE1NGFmZiIgZD0iTTEgNGgxMWw4IDEzLTYgMTB6TTE1IDI5bDEwLTE3djI0SDE1eiIvPjxwYXRoIGZpbGw9IiMwMGM3NjQiIGQ9Ik0yNyA0aDEyTDI2IDI2SDE0eiIvPjwvc3ZnPgo=" alt=""><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NzQgMTY2IiBmaWxsPSIjMTAxMzE1Ij48cGF0aCBkPSJNMCAwaDU5bDM5IDY1IDM5LTY1aDU3bC03MCAxMTF2NTVINzF2LTU1eiIvPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEzMyAxNjYgMjA2IDBoNjRsNzMgMTY2aC01NmwtMTEtMjhoLTc3bC0xMSAyOHptODEtNjhoNDdsLTIzLTU5eiIvPjxwYXRoIGQ9Ik0yOTAgMGgxODR2NDR2MGgtNjN2MTIyaC01NFY0NGgtNDh6Ii8+PC9zdmc+Cg==" alt="YAT"></a>
-<nav><a href="#about" data-en="About">О нас</a><a href="#work" data-en="Fields">Направления</a><a href="#year" data-en="Year one">Первый год</a></nav>
+<nav><a href="#about" data-en="About">О нас</a><a href="#work" data-en="Fields">Направления</a></nav>
 <div class="lang"><button aria-pressed="true">RU</button> / <button aria-pressed="false">EN</button></div></header>
 <main>
 <section class="hero" id="about">
 <div class="intro">
 <h1><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NzQgMTY2IiBmaWxsPSIjMTAxMzE1Ij48cGF0aCBkPSJNMCAwaDU5bDM5IDY1IDM5LTY1aDU3bC03MCAxMTF2NTVINzF2LTU1eiIvPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEzMyAxNjYgMjA2IDBoNjRsNzMgMTY2aC01NmwtMTEtMjhoLTc3bC0xMSAyOHptODEtNjhoNDdsLTIzLTU5eiIvPjxwYXRoIGQ9Ik0yOTAgMGgxODR2NDR2MGgtNjN2MTIyaC01NFY0NGgtNDh6Ii8+PC9zdmc+Cg==" alt="YAT"><span>Yet Another Tensor</span></h1>
-<p data-en="An independent tech lab. We’re starting out with AI, crypto and robotics.">Независимая IT-лаборатория. Начинаем с искусственного интеллекта, крипты и робототехники.</p>
+<p data-en="An independent tech lab. Our focus is AI, crypto and robotics.">Независимая IT-лаборатория. Наши направления — искусственный интеллект, крипта и робототехника.</p>
 <a class="cta" href="#work"><span data-en="Explore our fields">Наши направления</span><svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 2v16m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
 </div>
 <figure><div class="art"><canvas aria-label="Интерактивная модель"></canvas><i>+</i><i>+</i><i>+</i><i>+</i></div>
@@ -36,13 +48,57 @@ details{border-top:1px solid var(--line)}summary{cursor:pointer;list-style:none;
 </section>
 <section id="work"><h2><b>01</b><span data-en="Fields">Направления</span></h2>
 <details><summary><svg viewBox="0 0 40 40"><g id="flower"></g></svg><span data-en="Artificial intelligence">Искусственный интеллект</span></summary>
-<p data-en="We want to teach a camera to spot parts on a workbench. The first test is simple. Can it still tell a nut from a washer in the shadow of a hand?">Хотим научить камеру узнавать детали на рабочем столе. Первый тест простой. Отличит ли она гайку от шайбы, если на них падает тень от руки?</p></details>
+<section class="news" id="ai">
+<h3 data-en="News">Новости</h3>
+<div class="cards"><p class="empty" data-en="No news yet">Новостей пока нет</p></div>
+</section></details>
 <details><summary><svg viewBox="0 0 40 40"><path d="M20 2 37 11v18l-17 9-17-9V11zM3 11l17 9 17-9M20 20v18M12 6l17 9v18M28 6l-17 9v18"/></svg><span data-en="Crypto">Крипта</span></summary>
-<p data-en="We plan to build a small test network and take one node offline. What happens to transactions while it’s gone, and how does it catch up when it returns?">Планируем поднять маленькую тестовую сеть и отключить один узел. Что будет с транзакциями за это время и как узел догонит остальных, когда вернётся?</p></details>
+<section class="news" id="crypto">
+<h3 data-en="News">Новости</h3>
+<div class="cards"><p class="empty" data-en="No news yet">Новостей пока нет</p></div>
+</section></details>
 <details><summary><svg viewBox="0 0 40 40"><path d="M8 8h24v24H8zM15 15h10v10H15zM14 2v6m6-6v6m6-6v6M14 32v6m6-6v6m6-6v6M2 14h6m-6 6h6m-6 6h6M32 14h6m-6 6h6m-6 6h6"/></svg><span data-en="Hardware and robotics">Железо и робототехника</span></summary>
-<p data-en="We’d like to put a gripper together and connect it to the camera. The goal is to pick up that same washer, drop it into a tray and repeat ten times without help.">Хотим собрать захват и подключить к нему камеру. Задача — поднять ту самую шайбу, положить в лоток и повторить десять раз без нашей помощи.</p></details></section>
-<section id="year"><h2><b>02</b><span data-en="Year one">Первый год</span></h2><div><h3 data-en="Farming XP.">Фармим опыт.</h3><p data-en="YAT is just getting started. For our first year, we’re picking small questions we can answer by building something. We’ll keep notes on what worked, what broke and what to try next.">Мы только собираем YAT. На первый год выбираем задачи, которые можно проверить своими руками. Будем вести журнал экспериментов, записывать, что заработало, что сломалось и куда копать дальше.</p></div></section>
+<section class="news" id="robotics">
+<h3 data-en="News">Новости</h3>
+<div class="cards"><p class="empty" data-en="No news yet">Новостей пока нет</p></div>
+</section></details></section>
 </main><footer><span>© YAT · Yet Another Tensor</span><a href="#top" data-en="Back to top ↑">Наверх ↑</a></footer>
+<script>// Новости YAT. Добавьте запись в массив нужного направления.
+// {date:'2026-12-17', ru:{title:'Заголовок', body:'Текст'}, en:{title:'Title', body:'Text'}, url:'https://example.org/'}
+// Перевод и ссылка необязательны.
+const news = {
+  ai: [],
+  crypto: [],
+  robotics: []
+}
+
+function renderNews(feeds) {
+  for (const [id, entries] of Object.entries(feeds)) {
+    const cards = document.querySelector('#' + id + ' .cards')
+    if (!entries.length) continue
+    const items = [...entries].sort((a,b) => b.date.localeCompare(a.date))
+    cards.replaceChildren()
+    for (const item of items) {
+      const article = document.createElement('article')
+      const add = (tag, ru, en) => {
+        const node = document.createElement(tag)
+        node.textContent = ru
+        node.dataset.en = en || ru
+        article.append(node)
+        return node
+      }
+      const date = new Date(item.date + 'T00:00:00Z')
+      const format = lang => date.toLocaleDateString(lang,{dateStyle:'medium',timeZone:'UTC'})
+      add('time',format('ru-RU'),format('en-GB')).dateTime = item.date
+      add('h4',item.ru.title,item.en?.title)
+      add('p',item.ru.body,item.en?.body)
+      if (/^https?:\/\//i.test(item.url)) add('a','Подробнее ↗','Read more ↗').href = item.url
+      cards.append(article)
+    }
+  }
+}
+renderNews(news)
+</script>
 <script>const $=q=>document.querySelector(q), canvas=$('canvas'), ctx=canvas.getContext('2d')
 let index=0, angle=0, tilt=0, start, points=[], frame
 const {cos,sin,PI,hypot}=Math
